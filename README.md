@@ -1,5 +1,7 @@
 # 🐍 Python Exercises
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for how the pieces fit together.
+
 A personal collection of Python solutions to competitive programming and coding interview problems, organized by platform. Problems span algorithmic challenges from LeetCode, Beecrowd, Codeforces, ICPC, and a curated set of AWS interview-style questions.
 
 ## Structure
